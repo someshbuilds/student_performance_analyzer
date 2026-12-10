@@ -1,3 +1,4 @@
+# File: main.py
 # Driver application importing performance_analyzer package
 
 def validate_score(score):
